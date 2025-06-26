@@ -1,2 +1,6 @@
-# # Welcome to the data-literacy wiki!
+### Data Literacy
+***
+What does it mean to be data literate?
+
+
 
